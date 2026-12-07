@@ -2,7 +2,7 @@
 
 Releases are made by a Dialt maintainer. Nothing in CI publishes automatically from a pull request.
 
-Before the first release, configure a PyPI pending trusted publisher for organization `dialt-ai`,
+Before the first release, configure a PyPI pending trusted publisher for organization `TrelisResearch`,
 repository `pipecat-dialt`, and workflow `publish.yml`. Leave the optional environment name blank.
 The workflow uses OIDC; do not add a PyPI API token to GitHub.
 
