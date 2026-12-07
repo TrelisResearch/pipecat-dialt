@@ -31,10 +31,10 @@ dependencies = [
 local = ["pyaudio~=0.2.14"]
 
 [project.urls]
-Homepage = "https://github.com/dialt-ai/pipecat-dialt"
-Documentation = "https://github.com/dialt-ai/pipecat-dialt#readme"
-Issues = "https://github.com/dialt-ai/pipecat-dialt/issues"
-Changelog = "https://github.com/dialt-ai/pipecat-dialt/blob/main/CHANGELOG.md"
+Homepage = "https://github.com/TrelisResearch/pipecat-dialt"
+Documentation = "https://github.com/TrelisResearch/pipecat-dialt#readme"
+Issues = "https://github.com/TrelisResearch/pipecat-dialt/issues"
+Changelog = "https://github.com/TrelisResearch/pipecat-dialt/blob/main/CHANGELOG.md"
 
 [dependency-groups]
 dev = [

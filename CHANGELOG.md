@@ -39,6 +39,6 @@ uses [Semantic Versioning](https://semver.org/).
   tool execution/cancellation, runtime settings, structured errors, and SDK-owned resume handling.
 - Foundational no-VAD local-audio example and hermetic lifecycle/ordering regression tests.
 
-[Unreleased]: https://github.com/dialt-ai/pipecat-dialt/compare/v0.2.0...HEAD
-[0.2.0]: https://github.com/dialt-ai/pipecat-dialt/compare/v0.1.0...v0.2.0
-[0.1.0]: https://github.com/dialt-ai/pipecat-dialt/releases/tag/v0.1.0
+[Unreleased]: https://github.com/TrelisResearch/pipecat-dialt/compare/v0.2.0...HEAD
+[0.2.0]: https://github.com/TrelisResearch/pipecat-dialt/compare/v0.1.0...v0.2.0
+[0.1.0]: https://github.com/TrelisResearch/pipecat-dialt/releases/tag/v0.1.0
